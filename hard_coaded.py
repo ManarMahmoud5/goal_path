@@ -96,7 +96,7 @@ class ReactiveNavigator(Node):
                     continue
 
                 idx = j * width + i
-                if self.costmap.data[idx] == 100:
+                if self.costmap.data[idx] < 80 
                     ox = origin.x + i * res
                     oy = origin.y + j * res
                     dist = math.sqrt((rx - ox)**2 + (ry - oy)**2)
